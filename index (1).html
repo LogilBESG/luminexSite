@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Luminex ReCode — Luminex Client | Купить | Видео</title>
+  <meta name="description" content="Luminex ReCode (Luminex Client): страница с видео и покупкой. Нажмите /ВИДЕО/ чтобы посмотреть обзор, или /КУПИТЬ/ чтобы перейти в Discord." />
+  <meta name="keywords" content="luminex,luminex client,luminex recode,Luminex ReCode,купить luminex,client luminex" />
+  <meta name="theme-color" content="#0b1022" />
+
+  <!-- НОВАЯ ИКОНКА: Красная буква L -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23060816'/%3E%3Ctext x='50' y='50' font-family='Arial Black, sans-serif' font-size='70' font-weight='900' fill='%23ff2d55' text-anchor='middle' dominant-baseline='central'%3EL%3C/text%3E%3C/svg%3E">
+
+  <meta property="og:title" content="Luminex ReCode — Luminex Client" />
+  <meta property="og:description" content="Смотреть видео и купить Luminex ReCode через Discord." />
+  <meta property="og:type" content="website" />
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style>
+    :root{
+      --r:#ff2d55; /* neon red */
+      --b:#3b82f6; /* neon blue */
+      --bg:#060816;
+    }
+
+    html{ scroll-behavior: smooth; }
+
+    /* === СКРЫТЬ НАДПИСЬ LMARENA === */
+    a[href*="arena.site"],
+    a[href*="lmarena"],
+    a[href*="lm-arena"],
+    a[href*="lm arena"],
+    [id*="lmarena"],
+    [id*="arena"],
+    [class*="lmarena"],
+    [class*="arena-"],
+    [data-lmarena],
+    [data-arena],
+    [aria-label*="LMarena"],
+    [aria-label*="Arena"],
+    [title*="LMarena"],
+    [title*="arena.site"],
+    [aria-label*="arena.site"]{
+      display: none !important;
+      visibility: hidden !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
+      width: 0 !important;
+      height: 0 !important;
+      overflow: hidden !important;
+      position: absolute !important;
+    }
+
+    /* Animated red/blue aurora */
+    .aurora{
+      background:
+        radial-gradient(1200px 800px at 15% 10%, rgba(255,45,85,.35), transparent 55%),
+        radial-gradient(900px 700px at 80% 25%, rgba(59,130,246,.35), transparent 55%),
+        radial-gradient(900px 700px at 40% 85%, rgba(255,45,85,.22), transparent 60%),
+        radial-gradient(900px 700px at 75% 85%, rgba(59,130,246,.22), transparent 60%),
+        linear-gradient(180deg, #050617, #070a1d 45%, #050617);
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    .aurora::before{
+      content:"";
+      position:fixed; inset:-45%;
+      background:
+        conic-gradient(from 180deg at 50% 50%, rgba(255,45,85,.28), rgba(59,130,246,.26), rgba(255,45,85,.22));
+      filter: blur(55px);
+      opacity:.66;
+      animation: spin 22s linear infinite, drift 10s ease-in-out infinite alternate;
+      pointer-events:none;
+      transform-origin: 50% 50%;
+      mix-blend-mode: screen;
+    }
+
+    .aurora::after{
+      content:"";
+      position:fixed; inset:0;
+      background-image:
+        radial-gradient(rgba(255,255,255,.10) 1px, transparent 1px);
+      background-size: 26px 26px;
+      opacity:.07;
+      mask-image: radial-gradient(circle at 50% 30%, black 0%, rgba(0,0,0,.55) 55%, transparent 80%);
+      pointer-events:none;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes drift {
+      from{ translate: -1.5% -0.8%; scale: 1; }
+      to{ translate: 1.8% 1.2%; scale: 1.03; }
+    }
+
+    /* Extra animated glow orbs */
+    .glow-orb{
+      position: fixed;
+      width: 520px;
+      height: 520px;
+      border-radius: 9999px;
+      filter: blur(40px);
+      opacity: .18;
+      pointer-events: none;
+      mix-blend-mode: screen;
+      z-index: 0;
+      will-change: transform;
+    }
+    .glow-orb.orb-a{
+      left: -140px;
+      top: 10vh;
+      background: radial-gradient(circle at 30% 35%, rgba(255,45,85,.95), rgba(255,45,85,.0) 62%);
+      animation: orbA 14s ease-in-out infinite alternate;
+    }
+    .glow-orb.orb-b{
+      right: -170px;
+      top: 38vh;
+      background: radial-gradient(circle at 60% 45%, rgba(59,130,246,.95), rgba(59,130,246,.0) 64%);
+      animation: orbB 16s ease-in-out infinite alternate;
+    }
+    .glow-orb.orb-c{
+      left: 30vw;
+      bottom: -220px;
+      background: radial-gradient(circle at 50% 40%, rgba(255,45,85,.70), rgba(59,130,246,.45), rgba(0,0,0,0) 68%);
+      opacity: .14;
+      animation: orbC 18s ease-in-out infinite alternate;
+    }
+
+    @keyframes orbA{
+      from{ transform: translate3d(0,0,0) scale(1); }
+      to{ transform: translate3d(120px, 40px, 0) scale(1.06); }
+    }
+    @keyframes orbB{
+      from{ transform: translate3d(0,0,0) scale(1); }
+      to{ transform: translate3d(-150px, -55px, 0) scale(1.05); }
+    }
+    @keyframes orbC{
+      from{ transform: translate3d(0,0,0) scale(1); }
+      to{ transform: translate3d(40px, -120px, 0) scale(1.08); }
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      .aurora::before, .glow-orb{ animation: none !important; }
+      .tilt{ transform: none !important; }
+    }
+
+    /* Glass + neon */
+    .glass{
+      background: rgba(10, 14, 34, .62);
+      border: 1px solid rgba(255,255,255,.10);
+      box-shadow:
+        0 0 0 1px rgba(255,255,255,.04) inset,
+        0 20px 60px rgba(0,0,0,.55);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .neon-ring{
+      box-shadow:
+        0 0 0 1px rgba(255,255,255,.08) inset,
+        0 0 30px rgba(255,45,85,.22),
+        0 0 40px rgba(59,130,246,.18);
+    }
+
+    .text-neon{
+      text-shadow:
+        0 0 18px rgba(255,45,85,.28),
+        0 0 22px rgba(59,130,246,.22);
+    }
+
+    .btn-neon{
+      position: relative;
+      isolation: isolate;
+    }
+    .btn-neon::before{
+      content:"";
+      position:absolute; inset:-2px;
+      background: linear-gradient(90deg, rgba(255,45,85,.95), rgba(59,130,246,.95));
+      border-radius: 14px;
+      filter: blur(10px);
+      opacity:.55;
+      z-index:-1;
+      transition: opacity .25s ease, filter .25s ease;
+    }
+    .btn-neon:hover::before{ opacity:.88; filter: blur(15px); }
+
+    .tilt{
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+    .tilt .tilt-depth{ transform: translateZ(28px); }
+
+    /* Focus ring */
+    :focus-visible{ outline: 2px solid rgba(59,130,246,.85); outline-offset: 3px; }
+
+    /* Modal animation */
+    .fade-in{ animation: fadeIn .16s ease-out both; }
+    @keyframes fadeIn{ from{opacity:0; transform: translateY(6px) scale(.99);} to{opacity:1; transform: translateY(0) scale(1);} }
+
+    /* LM icon */
+    .lm-mark{
+      position: relative;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display:grid;
+      place-items:center;
+      border: 1px solid rgba(255,255,255,.12);
+      background: linear-gradient(135deg, rgba(255,45,85,.16), rgba(59,130,246,.16));
+      box-shadow: 0 0 0 1px rgba(255,255,255,.06) inset,
+        0 0 26px rgba(255,45,85,.18),
+        0 0 28px rgba(59,130,246,.16);
+    }
+    .lm-mark::before{
+      content:"";
+      position:absolute; inset:-2px;
+      border-radius: 16px;
+      background: linear-gradient(90deg, rgba(255,45,85,.75), rgba(59,130,246,.75));
+      filter: blur(12px);
+      opacity: .55;
+      z-index:-1;
+    }
+    .lm-mark span{
+      font-weight: 800;
+      letter-spacing: .02em;
+      font-size: 15px;
+      background: linear-gradient(90deg, rgba(255,195,205,.95), rgba(214,236,255,.95));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 18px rgba(255,45,85,.22), 0 0 22px rgba(59,130,246,.18);
+      user-select:none;
+    }
+
+    /* Language menu */
+    .menu{
+      transform-origin: top right;
+      animation: pop .12s ease-out both;
+    }
+    @keyframes pop{ from{ opacity:0; transform: translateY(-4px) scale(.98);} to{ opacity:1; transform: translateY(0) scale(1);} }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Product",
+    "name":"Luminex ReCode",
+    "alternateName":"Luminex Client",
+    "description":"Страница покупки Luminex ReCode (Luminex Client) и просмотра видео-обзора.",
+    "brand":{"@type":"Brand","name":"Luminex"},
+    "offers":{
+      "@type":"Offer",
+      "availability":"https://schema.org/InStock",
+      "url":"https://discord.gg/ACEPWtqj"
+    }
+  }
+  </script>
+</head>
+
+<body class="min-h-screen text-slate-100 aurora">
+  <!-- extra animation layers -->
+  <div class="glow-orb orb-a"></div>
+  <div class="glow-orb orb-b"></div>
+  <div class="glow-orb orb-c"></div>
+
+  <a class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 glass px-4 py-2 rounded-xl" href="#main" data-i18n="skip">Перейти к контенту</a>
+
+  <!-- Top bar -->
+  <header class="relative z-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+      <div class="glass neon-ring rounded-2xl px-4 sm:px-6 py-4 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="lm-mark" aria-hidden="true"><span>LM</span></div>
+          <div class="min-w-0">
+            <div class="font-semibold tracking-tight truncate">Luminex <span class="text-white/70">ReCode</span></div>
+            <div class="text-xs text-white/55 truncate">luminex • luminex client • luminex recode</div>
+          </div>
+        </div>
+
+        <nav class="hidden sm:flex items-center gap-2">
+          <a href="#home" class="px-3 py-2 rounded-xl text-sm text-white/80 hover:text-white hover:bg-white/5" data-i18n="nav.home">Главная</a>
+          <a href="#video" class="px-3 py-2 rounded-xl text-sm text-white/80 hover:text-white hover:bg-white/5" data-i18n="nav.video">Видео</a>
+          <a href="#buy" class="px-3 py-2 rounded-xl text-sm text-white/80 hover:text-white hover:bg-white/5" data-i18n="nav.buy">Купить</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <!-- language -->
+          <div class="relative">
+            <button id="langBtn" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl text-sm bg-white/5 hover:bg-white/10 border border-white/10" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu" title="Language">
+              <svg class="size-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 21c4.97 0 9-4.03 9-9s-4.03-9-9-9-9 4.03-9 9 4.03 9 9 9Z" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M3 12h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M12 3c2.8 2.45 4.5 5.6 4.5 9S14.8 18.55 12 21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M12 3c-2.8 2.45-4.5 5.6-4.5 9S9.2 18.55 12 21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              <span id="langLabel" class="font-semibold">RU</span>
+            </button>
+            <div id="langMenu" class="menu hidden absolute right-0 mt-2 w-40 glass neon-ring rounded-2xl p-2 border border-white/10" role="menu">
+              <button class="w-full text-left px-3 py-2 rounded-xl hover:bg-white/5 text-sm" role="menuitem" data-set-lang="ru">Русский (RU)</button>
+              <button class="w-full text-left px-3 py-2 rounded-xl hover:bg-white/5 text-sm" role="menuitem" data-set-lang="en">English (EN)</button>
+            </div>
+          </div>
+
+          <button id="copyLinkBtn" class="hidden sm:inline-flex items-center gap-2 px-3 py-2 rounded-xl text-sm bg-white/5 hover:bg-white/10 border border-white/10" data-i18n="top.copyLink">
+            <svg class="size-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 13a5 5 0 0 0 7.07 0l1.41-1.41a5 5 0 0 0-7.07-7.07L10 4.93" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M14 11a5 5 0 0 0-7.07 0L5.52 12.41a5 5 0 0 0 7.07 7.07L14 19.07" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            Ссылка
+          </button>
+
+          <a href="#buy" class="btn-neon inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-rose-500/25 to-blue-500/25 border border-white/10 hover:border-white/20">
+            <span class="text-sm font-semibold">/КУПИТЬ/</span>
+            <span class="text-xs text-white/60" data-i18n="top.discord">Discord</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="relative z-10">
+    <noscript>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+        <div class="glass rounded-2xl p-4 border border-white/10 text-sm text-white/75" data-i18n="noscript">
+          Для работы модального окна видео нужен JavaScript.
+        </div>
+      </div>
+    </noscript>
+
+    <!-- Hero -->
+    <section id="home" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10">
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass border border-white/10 text-xs text-white/75">
+            <span class="inline-block size-2 rounded-full bg-rose-400 shadow-[0_0_18px_rgba(255,45,85,.55)]"></span>
+            <span data-i18n="hero.badge">Официальная страница: <span class="text-white">Luminex ReCode</span></span>
+          </div>
+
+          <h1 class="mt-4 text-4xl sm:text-5xl font-semibold leading-tight tracking-tight text-neon">
+            Luminex ReCode
+            <span class="block bg-gradient-to-r from-rose-300 via-white to-blue-300 bg-clip-text text-transparent" data-i18n="hero.tagline">красно‑синий визуал. быстрый вход.</span>
+          </h1>
+
+          <p class="mt-4 text-white/70 leading-relaxed" data-i18n-html="hero.desc">
+            Ищется по запросам: <span class="text-white">luminex</span>, <span class="text-white">luminex client</span>, <span class="text-white">luminex recode</span>.
+            Здесь можно посмотреть видео и перейти к покупке через Discord.
+          </p>
+
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
+            <button id="openVideoBtn" class="btn-neon inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-rose-500/20 to-blue-500/20 border border-white/10 hover:border-white/20">
+              <span class="font-semibold">/ВИДЕО/</span>
+              <span class="text-white/60 text-sm" data-i18n="hero.youtube">YouTube</span>
+            </button>
+            <a id="buyBtn" href="https://discord.gg/ACEPWtqj" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10">
+              <span class="font-semibold">/КУПИТЬ/</span>
+              <span class="text-white/60 text-sm" data-i18n="hero.discordServer">Discord сервер</span>
+            </a>
+          </div>
+
+          <div class="mt-5 text-xs text-white/55" data-i18n-html="hero.hint">
+            Подсказка: можно открыть видео прямой ссылкой <span class="text-white">#video</span> или перейти к покупке <span class="text-white">#buy</span>.
+          </div>
+        </div>
+
+        <!-- Showcase card -->
+        <div class="relative">
+          <div id="tiltCard" class="tilt glass neon-ring rounded-3xl p-6 sm:p-8">
+            <div class="tilt-depth">
+              <div class="flex items-center justify-between">
+                <div class="text-sm text-white/70" data-i18n="showcase.subtitle">Luminex Client</div>
+                <div class="px-2.5 py-1 rounded-full text-xs bg-white/5 border border-white/10" data-i18n="showcase.build">ReCode build</div>
+              </div>
+
+              <div class="mt-6 grid grid-cols-2 gap-3">
+                <div class="rounded-2xl p-4 bg-gradient-to-br from-rose-500/15 to-transparent border border-white/10">
+                  <div class="text-xs text-white/60" data-i18n="showcase.style">Стиль</div>
+                  <div class="mt-1 font-semibold">Neon Red/Blue</div>
+                </div>
+                <div class="rounded-2xl p-4 bg-gradient-to-br from-blue-500/15 to-transparent border border-white/10">
+                  <div class="text-xs text-white/60" data-i18n="showcase.access">Доступ</div>
+                  <div class="mt-1 font-semibold" data-i18n="showcase.discord">Через Discord</div>
+                </div>
+                <div class="rounded-2xl p-4 bg-white/5 border border-white/10">
+                  <div class="text-xs text-white/60" data-i18n="showcase.video">Видео</div>
+                  <div class="mt-1 font-semibold" data-i18n="showcase.player">Встроенный плеер</div>
+                </div>
+                <div class="rounded-2xl p-4 bg-white/5 border border-white/10">
+                  <div class="text-xs text-white/60" data-i18n="showcase.nav">Навигация</div>
+                  <div class="mt-1 font-semibold">#video / #buy</div>
+                </div>
+              </div>
+
+              <div class="mt-6 rounded-2xl p-4 bg-gradient-to-r from-rose-500/10 via-white/5 to-blue-500/10 border border-white/10">
+                <div class="flex items-start gap-3">
+                  <div class="mt-0.5 size-10 rounded-xl bg-white/5 border border-white/10 grid place-items-center">
+                    <svg class="size-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 18a6 6 0 1 0-6-6" stroke="rgba(255,255,255,.85)" stroke-width="1.6" stroke-linecap="round"/>
+                      <path d="M6 12h6l2.5-2.5" stroke="rgba(255,255,255,.85)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="font-semibold" data-i18n="showcase.fastTitle">Сделано под быстрый переход</div>
+                    <div class="text-sm text-white/70 mt-1" data-i18n="showcase.fastDesc">Кнопка /ВИДЕО/ открывает ролик, /КУПИТЬ/ ведёт на Discord сервер.</div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          <div class="absolute -inset-8 -z-10 opacity-60 blur-2xl bg-gradient-to-r from-rose-500/25 via-transparent to-blue-500/25 rounded-[3rem]"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video section -->
+    <section id="video" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="glass neon-ring rounded-3xl p-6 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+          <div>
+            <h2 class="text-2xl font-semibold tracking-tight" data-i18n="video.title">Видео</h2>
+            <p class="mt-2 text-white/70" data-i18n="video.desc">Нажмите, чтобы открыть встроенный плеер (старт с 0:39).</p>
+          </div>
+          <button class="btn-neon inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-rose-500/20 to-blue-500/20 border border-white/10 hover:border-white/20" id="openVideoBtn2">
+            <span class="font-semibold">/ВИДЕО/</span>
+            <span class="text-white/60 text-sm" data-i18n="video.open">Открыть</span>
+          </button>
+        </div>
+
+        <div class="mt-6 grid md:grid-cols-3 gap-4">
+          <div class="rounded-2xl p-4 bg-white/5 border border-white/10">
+            <div class="text-sm font-semibold" data-i18n="video.link">Ссылка</div>
+            <a class="mt-2 inline-block text-sm text-blue-200 hover:text-blue-100 underline underline-offset-4" href="https://www.youtube.com/watch?v=etNwDRwLm58&t=39s" target="_blank" rel="noopener">youtube.com/watch?v=etNwDRwLm58&t=39s</a>
+          </div>
+          <div class="rounded-2xl p-4 bg-white/5 border border-white/10">
+            <div class="text-sm font-semibold" data-i18n="video.format">Формат</div>
+            <div class="mt-2 text-sm text-white/70" data-i18n="video.formatDesc">Встроенное окно (modal), авто‑стоп при закрытии.</div>
+          </div>
+          <div class="rounded-2xl p-4 bg-white/5 border border-white/10">
+            <div class="text-sm font-semibold" data-i18n="video.direct">Прямая навигация</div>
+            <div class="mt-2 text-sm text-white/70" data-i18n-html="video.directDesc">Откройте страницу с <span class="text-white">#video</span> — видео появится сразу.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buy section -->
+    <section id="buy" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 pb-16">
+      <div class="glass neon-ring rounded-3xl p-6 sm:p-8">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+          <div>
+            <h2 class="text-2xl font-semibold tracking-tight" data-i18n="buy.title">Купить Luminex ReCode</h2>
+            <p class="mt-2 text-white/70" data-i18n="buy.desc">Покупка/доступ оформляется через Discord сервер. Нажмите /КУПИТЬ/ — откроется приглашение.</p>
+
+            <!-- Price square -->
+            <div class="mt-5 max-w-md">
+              <div class="rounded-3xl p-5 bg-gradient-to-br from-rose-500/14 via-white/5 to-blue-500/14 border border-white/10 neon-ring">
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <div class="text-xs text-white/60" data-i18n="buy.plan">Тариф</div>
+                    <div class="mt-1 text-lg font-semibold">Luminex Forever</div>
+                    <div class="mt-2 text-sm text-white/65" data-i18n="buy.planHint">Доступ оформляется через Discord.</div>
+                  </div>
+                  <div class="shrink-0 rounded-2xl px-4 py-2 bg-black/30 border border-white/10">
+                    <div class="text-xs text-white/60" data-i18n="buy.price">Цена</div>
+                    <div class="text-xl font-semibold">500 ₽</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-5 grid sm:grid-cols-3 gap-3">
+              <div class="rounded-2xl p-4 bg-gradient-to-br from-rose-500/12 to-transparent border border-white/10">
+                <div class="text-xs text-white/60" data-i18n="buy.step1">Шаг 1</div>
+                <div class="mt-1 font-semibold" data-i18n="buy.step1t">Перейти в Discord</div>
+              </div>
+              <div class="rounded-2xl p-4 bg-gradient-to-br from-white/6 to-transparent border border-white/10">
+                <div class="text-xs text-white/60" data-i18n="buy.step2">Шаг 2</div>
+                <div class="mt-1 font-semibold" data-i18n="buy.step2t">Открыть канал покупки</div>
+              </div>
+              <div class="rounded-2xl p-4 bg-gradient-to-br from-blue-500/12 to-transparent border border-white/10">
+                <div class="text-xs text-white/60" data-i18n="buy.step3">Шаг 3</div>
+                <div class="mt-1 font-semibold" data-i18n="buy.step3t">Получить доступ</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="w-full lg:w-[420px]">
+            <div class="rounded-3xl p-6 bg-gradient-to-br from-rose-500/12 via-white/5 to-blue-500/12 border border-white/10">
+              <div class="flex items-center justify-between">
+                <div class="text-sm text-white/70" data-i18n="buy.invite">Discord invite</div>
+                <div class="text-xs px-2 py-1 rounded-full bg-white/5 border border-white/10" data-i18n="buy.newTab">opens in new tab</div>
+              </div>
+
+              <div class="mt-4">
+                <div class="text-lg font-semibold">https://discord.gg/ACEPWtqj</div>
+                <div class="text-sm text-white/65 mt-1" data-i18n="buy.copyHint">Если ссылка не открывается — скопируйте и вставьте в браузер.</div>
+              </div>
+
+              <div class="mt-5 flex flex-col sm:flex-row gap-3">
+                <a href="https://discord.gg/ACEPWtqj" target="_blank" rel="noopener" class="btn-neon inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-rose-500/20 to-blue-500/20 border border-white/10 hover:border-white/20">
+                  <span class="font-semibold">/КУПИТЬ/</span>
+                  <span class="text-white/60 text-sm" data-i18n="buy.go">Перейти</span>
+                </a>
+                <button id="copyDiscordBtn" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10">
+                  <svg class="size-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 9h11v11H9V9Z" stroke="currentColor" stroke-width="1.6"/>
+                    <path d="M4 15H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" stroke="currentColor" stroke-width="1.6"/>
+                  </svg>
+                  <span class="text-sm" data-i18n="buy.copy">Скопировать</span>
+                </button>
+              </div>
+
+              <div id="toast" class="mt-4 hidden text-sm text-white/80">
+                <span class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white/5 border border-white/10">Скопировано.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 grid md:grid-cols-3 gap-4">
+          <div class="rounded-2xl p-5 bg-white/5 border border-white/10">
+            <div class="font-semibold" data-i18n="cards.search">Поиск</div>
+            <p class="mt-2 text-sm text-white/70" data-i18n-html="cards.searchDesc">На странице присутствуют ключевые слова: <span class="text-white">luminex</span>, <span class="text-white">luminex client</span>, <span class="text-white">luminex recode</span>.</p>
+          </div>
+          <div class="rounded-2xl p-5 bg-white/5 border border-white/10">
+            <div class="font-semibold" data-i18n="cards.security">Безопасность</div>
+            <p class="mt-2 text-sm text-white/70" data-i18n="cards.securityDesc">Ссылки открываются в новой вкладке. Видео — внутри страницы.</p>
+          </div>
+          <div class="rounded-2xl p-5 bg-white/5 border border-white/10">
+            <div class="font-semibold" data-i18n="cards.nav">Навигация</div>
+            <p class="mt-2 text-sm text-white/70" data-i18n-html="cards.navDesc">Хэши: <span class="text-white">#home</span>, <span class="text-white">#video</span>, <span class="text-white">#buy</span>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
+      <div class="glass rounded-2xl px-6 py-5 border border-white/10 flex flex-col gap-3">
+        <div class="flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
+          <div class="text-sm text-white/65" id="footerLine" data-i18n="footer.line">
+            © <span id="year"></span> Luminex ReCode. Ключи: luminex / luminex client / luminex recode.
+          </div>
+          <div class="text-xs text-white/50" data-i18n="footer.type">Страница-лендинг (single page).</div>
+        </div>
+
+        <div class="pt-2 border-t border-white/10 flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between">
+          <div class="text-xs text-white/60">OWNER <span class="text-white">@by_random2</span></div>
+          <div class="text-xs text-white/60">web coder <span class="text-white">@ghghgh07009</span></div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Video Modal -->
+  <div id="videoModal" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+    <div class="relative w-full h-full grid place-items-center p-4">
+      <div class="fade-in w-full max-w-4xl">
+        <div class="glass neon-ring rounded-3xl overflow-hidden">
+          <div class="flex items-center justify-between px-4 sm:px-6 py-4 border-b border-white/10">
+            <div>
+              <div class="font-semibold" data-i18n="modal.title">/ВИДЕО/ — Luminex ReCode</div>
+              <div class="text-xs text-white/60" data-i18n="modal.sub">YouTube embed (start 0:39)</div>
+            </div>
+            <button id="closeVideoBtn" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-sm" data-i18n="modal.close">Закрыть</button>
+          </div>
+          <div class="bg-black">
+            <div class="aspect-video" id="videoFrameWrap"></div>
+          </div>
+          <div class="px-4 sm:px-6 py-4 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
+            <a class="text-sm text-blue-200 hover:text-blue-100 underline underline-offset-4" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=etNwDRwLm58&t=39s" data-i18n="modal.openYT">Открыть на YouTube</a>
+            <div class="text-xs text-white/55" data-i18n="modal.esc">Нажмите ESC, чтобы закрыть.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const YT_WATCH = 'https://www.youtube.com/watch?v=etNwDRwLm58&t=39s';
+    const YT_EMBED = 'https://www.youtube.com/embed/etNwDRwLm58?start=39&autoplay=1&rel=0&modestbranding=1';
+    const DISCORD = 'https://discord.gg/ACEPWtqj';
+
+    // === УДАЛЕНИЕ НАДПИСИ LMARENA ===
+    function removeLMArenaBadge(){
+      const keywords = [
+        'built with',
+        'lmarena',
+        'lm arena',
+        'lm-arena',
+        'arena.site',
+        'content is user-generated'
+      ];
+
+      document.querySelectorAll(`
+        a[href*="arena.site"],
+        a[href*="lmarena"],
+        a[href*="lm-arena"],
+        [id*="lmarena"],
+        [id*="arena-badge"],
+        [class*="lmarena"],
+        [class*="arena-badge"],
+        [data-lmarena],
+        [data-arena]
+      `).forEach(el => {
+        const parent = el.closest('div,aside,footer,section,nav,header') || el;
+        parent.remove();
+      });
+
+      const all = Array.from(document.querySelectorAll('body *'));
+      for(const el of all){
+        if(!el || !el.textContent) continue;
+        const text = el.textContent.trim().toLowerCase();
+        if(!text || text.length > 200) continue;
+        
+        const hasKeyword = keywords.some(k => text.includes(k));
+        if(hasKeyword){
+          const rect = el.getBoundingClientRect?.();
+          if(rect && rect.width < 400 && rect.height < 150){
+            const isOwnContent = el.closest('main,header,footer');
+            if(!isOwnContent || (rect.width < 200 && rect.height < 80)){
+              el.remove();
+            }
+          }
+        }
+      }
+
+      document.querySelectorAll('div,aside,a').forEach(el => {
+        const style = window.getComputedStyle(el);
+        if((style.position === 'fixed' || style.position === 'absolute') && 
+           (style.bottom === '0px' || parseInt(style.bottom) < 50)){
+          const rect = el.getBoundingClientRect?.();
+          if(rect && rect.width < 400 && rect.height < 100){
+            const text = el.textContent?.toLowerCase() || '';
+            if(keywords.some(k => text.includes(k))){
+              el.remove();
+            }
+          }
+        }
+      });
+    }
+
+    removeLMArenaBadge();
+    if(document.readyState === 'loading'){
+      document.addEventListener('DOMContentLoaded', removeLMArenaBadge);
+    }
+    window.addEventListener('load', () => {
+      removeLMArenaBadge();
+      setTimeout(removeLMArenaBadge, 500);
+      setTimeout(removeLMArenaBadge, 1500);
+    });
+    const observer = new MutationObserver(() => removeLMArenaBadge());
+    observer.observe(document.documentElement, {
+      subtree: true, 
+      childList: true,
+      attributes: true,
+      attributeFilter: ['style', 'class', 'id']
+    });
+    setInterval(removeLMArenaBadge, 2000);
+
+    // i18n
+    const I18N = {
+      ru: {
+        skip: 'Перейти к контенту',
+        noscript: 'Для работы модального окна видео нужен JavaScript.',
+        'nav.home': 'Главная',
+        'nav.video': 'Видео',
+        'nav.buy': 'Купить',
+        'top.copyLink': 'Ссылка',
+        'top.discord': 'Discord',
+        'hero.badge': 'Официальная страница: <span class="text-white">Luminex ReCode</span>',
+        'hero.tagline': 'красно‑синий визуал. быстрый вход.',
+        'hero.desc': 'Ищется по запросам: <span class="text-white">luminex</span>, <span class="text-white">luminex client</span>, <span class="text-white">luminex recode</span>. Здесь можно посмотреть видео и перейти к покупке через Discord.',
+        'hero.youtube': 'YouTube',
+        'hero.discordServer': 'Discord сервер',
+        'hero.hint': 'Подсказка: можно открыть видео прямой ссылкой <span class="text-white">#video</span> или перейти к покупке <span class="text-white">#buy</span>.',
+        'showcase.subtitle': 'Luminex Client',
+        'showcase.build': 'ReCode build',
+        'showcase.style': 'Стиль',
+        'showcase.access': 'Доступ',
+        'showcase.discord': 'Через Discord',
+        'showcase.video': 'Видео',
+        'showcase.player': 'Встроенный плеер',
+        'showcase.nav': 'Навигация',
+        'showcase.fastTitle': 'Сделано под быстрый переход',
+        'showcase.fastDesc': 'Кнопка /ВИДЕО/ открывает ролик, /КУПИТЬ/ ведёт на Discord сервер.',
+        'video.title': 'Видео',
+        'video.desc': 'Нажмите, чтобы открыть встроенный плеер (старт с 0:39).',
+        'video.open': 'Открыть',
+        'video.link': 'Ссылка',
+        'video.format': 'Формат',
+        'video.formatDesc': 'Встроенное окно (modal), авто‑стоп при закрытии.',
+        'video.direct': 'Прямая навигация',
+        'video.directDesc': 'Откройте страницу с <span class="text-white">#video</span> — видео появится сразу.',
+        'buy.title': 'Купить Luminex ReCode',
+        'buy.desc': 'Покупка/доступ оформляется через Discord сервер. Нажмите /КУПИТЬ/ — откроется приглашение.',
+        'buy.plan': 'Тариф',
+        'buy.planHint': 'Доступ оформляется через Discord.',
+        'buy.price': 'Цена',
+        'buy.step1': 'Шаг 1',
+        'buy.step1t': 'Перейти в Discord',
+        'buy.step2': 'Шаг 2',
+        'buy.step2t': 'Открыть канал покупки',
+        'buy.step3': 'Шаг 3',
+        'buy.step3t': 'Получить доступ',
+        'buy.invite': 'Discord invite',
+        'buy.newTab': 'opens in new tab',
+        'buy.copyHint': 'Если ссылка не открывается — скопируйте и вставьте в браузер.',
+        'buy.go': 'Перейти',
+        'buy.copy': 'Скопировать',
+        'cards.search': 'Поиск',
+        'cards.searchDesc': 'На странице присутствуют ключевые слова: <span class="text-white">luminex</span>, <span class="text-white">luminex client</span>, <span class="text-white">luminex recode</span>.',
+        'cards.security': 'Безопасность',
+        'cards.securityDesc': 'Ссылки открываются в новой вкладке. Видео — внутри страницы.',
+        'cards.nav': 'Навигация',
+        'cards.navDesc': 'Хэши: <span class="text-white">#home</span>, <span class="text-white">#video</span>, <span class="text-white">#buy</span>.',
+        'footer.line': '© <span id="year"></span> Luminex ReCode. Ключи: luminex / luminex client / luminex recode.',
+        'footer.type': 'Страница-лендинг (single page).',
+        'modal.title': '/ВИДЕО/ — Luminex ReCode',
+        'modal.sub': 'YouTube embed (start 0:39)',
+        'modal.close': 'Закрыть',
+        'modal.openYT': 'Открыть на YouTube',
+        'modal.esc': 'Нажмите ESC, чтобы закрыть.',
+        toast: {
+          discordOk: 'Ссылка Discord скопирована.',
+          pageOk: 'Ссылка на страницу скопирована.',
+          fail: 'Не удалось скопировать.'
+        }
+      },
+      en: {
+        skip: 'Skip to content',
+        noscript: 'JavaScript is required for the video modal.',
+        'nav.home': 'Home',
+        'nav.video': 'Video',
+        'nav.buy': 'Buy',
+        'top.copyLink': 'Link',
+        'top.discord': 'Discord',
+        'hero.badge': 'Official page: <span class="text-white">Luminex ReCode</span>',
+        'hero.tagline': 'red‑blue neon. instant access.',
+        'hero.desc': 'Search keywords: <span class="text-white">luminex</span>, <span class="text-white">luminex client</span>, <span class="text-white">luminex recode</span>. Watch the video and proceed to purchase via Discord.',
+        'hero.youtube': 'YouTube',
+        'hero.discordServer': 'Discord server',
+        'hero.hint': 'Tip: open the video via <span class="text-white">#video</span> or jump to purchase via <span class="text-white">#buy</span>.',
+        'showcase.subtitle': 'Luminex Client',
+        'showcase.build': 'ReCode build',
+        'showcase.style': 'Style',
+        'showcase.access': 'Access',
+        'showcase.discord': 'Via Discord',
+        'showcase.video': 'Video',
+        'showcase.player': 'Embedded player',
+        'showcase.nav': 'Navigation',
+        'showcase.fastTitle': 'Designed for fast flow',
+        'showcase.fastDesc': 'The /VIDEO/ button opens the review, /BUY/ takes you to the Discord server.',
+        'video.title': 'Video',
+        'video.desc': 'Click to open the embedded player (starts at 0:39).',
+        'video.open': 'Open',
+        'video.link': 'Link',
+        'video.format': 'Format',
+        'video.formatDesc': 'Modal embed with auto-stop on close.',
+        'video.direct': 'Direct navigation',
+        'video.directDesc': 'Open the page with <span class="text-white">#video</span> — it will show immediately.',
+        'buy.title': 'Buy Luminex ReCode',
+        'buy.desc': 'Purchase/access is handled via the Discord server. Tap /BUY/ to open the invite.',
+        'buy.plan': 'Plan',
+        'buy.planHint': 'Access is handled via Discord.',
+        'buy.price': 'Price',
+        'buy.step1': 'Step 1',
+        'buy.step1t': 'Join Discord',
+        'buy.step2': 'Step 2',
+        'buy.step2t': 'Open the purchase channel',
+        'buy.step3': 'Step 3',
+        'buy.step3t': 'Get access',
+        'buy.invite': 'Discord invite',
+        'buy.newTab': 'opens in new tab',
+        'buy.copyHint': 'If the link doesn't open, copy it and paste into your browser.',
+        'buy.go': 'Go',
+        'buy.copy': 'Copy',
+        'cards.search': 'Search',
+        'cards.searchDesc': 'This page includes keywords: <span class="text-white">luminex</span>, <span class="text-white">luminex client</span>, <span class="text-white">luminex recode</span>.',
+        'cards.security': 'Security',
+        'cards.securityDesc': 'Links open in a new tab. Video stays on-page.',
+        'cards.nav': 'Navigation',
+        'cards.navDesc': 'Hashes: <span class="text-white">#home</span>, <span class="text-white">#video</span>, <span class="text-white">#buy</span>.',
+        'footer.line': '© <span id="year"></span> Luminex ReCode. Keywords: luminex / luminex client / luminex recode.',
+        'footer.type': 'Landing page (single page).',
+        'modal.title': '/VIDEO/ — Luminex ReCode',
+        'modal.sub': 'YouTube embed (start 0:39)',
+        'modal.close': 'Close',
+        'modal.openYT': 'Open on YouTube',
+        'modal.esc': 'Press ESC to close.',
+        toast: {
+          discordOk: 'Discord link copied.',
+          pageOk: 'Page link copied.',
+          fail: 'Copy failed.'
+        }
+      }
+    };
+
+    let currentLang = 'ru';
+
+    function setLang(lang){
+      const next = (lang || 'ru').toLowerCase();
+      if (!I18N[next]) return;
+      currentLang = next;
+      localStorage.setItem('lang', next);
+      document.documentElement.setAttribute('lang', next);
+      const label = document.getElementById('langLabel');
+      if (label) label.textContent = next.toUpperCase();
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        const val = I18N[next][key];
+        if (typeof val === 'string') el.textContent = val;
+        else if (val != null) el.textContent = String(val);
+      });
+
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const key = el.getAttribute('data-i18n-html');
+        const val = I18N[next][key];
+        if (typeof val === 'string') el.innerHTML = val;
+      });
+
+      const footer = document.getElementById('footerLine');
+      if (footer) {
+        footer.innerHTML = I18N[next]['footer.line'];
+        const yearEl = footer.querySelector('#year') || document.getElementById('year');
+        (yearEl || document.getElementById('year'));
+      }
+
+      const y = new Date().getFullYear();
+      document.querySelectorAll('#year').forEach(el => el.textContent = y);
+
+      document.title = next === 'en'
+        ? 'Luminex ReCode — Luminex Client | Buy | Video'
+        : 'Luminex ReCode — Luminex Client | Купить | Видео';
+    }
+
+    // Video modal
+    const modal = document.getElementById('videoModal');
+    const frameWrap = document.getElementById('videoFrameWrap');
+    const openBtns = [document.getElementById('openVideoBtn'), document.getElementById('openVideoBtn2')].filter(Boolean);
+    const closeBtn = document.getElementById('closeVideoBtn');
+
+    function setHashSafely(next){
+      if (location.hash !== next) history.replaceState(null, '', next);
+    }
+
+    function openVideo(){
+      setHashSafely('#video');
+      modal.classList.remove('hidden');
+
+      frameWrap.innerHTML = `
+        <iframe
+          class="w-full h-full"
+          src="${YT_EMBED}"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>`;
+
+      document.documentElement.style.overflow = 'hidden';
+    }
+
+    function closeVideo({keepHash=false} = {}){
+      modal.classList.add('hidden');
+      frameWrap.innerHTML = '';
+      document.documentElement.style.overflow = '';
+      if (!keepHash && location.hash === '#video') {
+        history.replaceState(null, '', '#home');
+      }
+    }
+
+    openBtns.forEach(btn => btn.addEventListener('click', openVideo));
+    closeBtn.addEventListener('click', () => closeVideo());
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal || e.target === modal.firstElementChild) closeVideo();
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeVideo();
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const href = a.getAttribute('href');
+        if (!href || href === '#') return;
+        const el = document.querySelector(href);
+        if (!el) return;
+        e.preventDefault();
+        history.pushState(null, '', href);
+        el.scrollIntoView({behavior:'smooth', block:'start'});
+        if (href === '#video') openVideo();
+      });
+    });
+
+    function handleHash(){
+      const h = (location.hash || '#home').toLowerCase();
+      if (h === '#video') {
+        openVideo();
+        document.getElementById('video')?.scrollIntoView({behavior:'smooth', block:'start'});
+      } else if (h === '#buy') {
+        document.getElementById('buy')?.scrollIntoView({behavior:'smooth', block:'start'});
+      } else {
+        document.getElementById('home')?.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    }
+
+    window.addEventListener('hashchange', () => {
+      if (location.hash === '#video') openVideo();
+      if (location.hash !== '#video' && !modal.classList.contains('hidden')) closeVideo({keepHash:true});
+    });
+
+    const toast = document.getElementById('toast');
+    const copyDiscordBtn = document.getElementById('copyDiscordBtn');
+    const copyLinkBtn = document.getElementById('copyLinkBtn');
+
+    async function copyText(text){
+      try{
+        await navigator.clipboard.writeText(text);
+        return true;
+      }catch{
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        const ok = document.execCommand('copy');
+        ta.remove();
+        return ok;
+      }
+    }
+
+    function showToast(msg){
+      toast.classList.remove('hidden');
+      toast.querySelector('span').textContent = msg;
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => toast.classList.add('hidden'), 1400);
+    }
+
+    copyDiscordBtn?.addEventListener('click', async () => {
+      const ok = await copyText(DISCORD);
+      const t = I18N[currentLang].toast;
+      showToast(ok ? t.discordOk : t.fail);
+    });
+
+    copyLinkBtn?.addEventListener('click', async () => {
+      const url = location.href;
+      const ok = await copyText(url);
+      const t = I18N[currentLang].toast;
+      showToast(ok ? t.pageOk : t.fail);
+    });
+
+    const tilt = document.getElementById('tiltCard');
+    const clamp = (n, a, b) => Math.min(b, Math.max(a, n));
+
+    function onMove(e){
+      if (!tilt) return;
+      const r = tilt.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width;
+      const y = (e.clientY - r.top) / r.height;
+      const rx = clamp((0.5 - y) * 10, -8, 8);
+      const ry = clamp((x - 0.5) * 12, -10, 10);
+      tilt.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-2px)`;
+    }
+    function onLeave(){
+      if (!tilt) return;
+      tilt.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg)';
+    }
+    tilt?.addEventListener('mousemove', onMove);
+    tilt?.addEventListener('mouseleave', onLeave);
+
+    document.getElementById('year')?.textContent = new Date().getFullYear();
+
+    if (!location.hash) history.replaceState(null, '', '#home');
+
+    const langBtn = document.getElementById('langBtn');
+    const langMenu = document.getElementById('langMenu');
+
+    function closeLangMenu(){
+      if (!langMenu) return;
+      langMenu.classList.add('hidden');
+      langBtn?.setAttribute('aria-expanded', 'false');
+    }
+
+    function toggleLangMenu(){
+      if (!langMenu) return;
+      const open = langMenu.classList.contains('hidden');
+      if (open) {
+        langMenu.classList.remove('hidden');
+        langBtn?.setAttribute('aria-expanded', 'true');
+      } else {
+        closeLangMenu();
+      }
+    }
+
+    langBtn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      toggleLangMenu();
+    });
+
+    langMenu?.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-set-lang]');
+      if (!btn) return;
+      setLang(btn.getAttribute('data-set-lang'));
+      closeLangMenu();
+    });
+
+    window.addEventListener('click', () => closeLangMenu());
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLangMenu();
+    });
+
+    const saved = localStorage.getItem('lang');
+    const auto = (navigator.language || '').toLowerCase().startsWith('ru') ? 'ru' : 'en';
+    setLang(saved || auto || 'ru');
+
+    requestAnimationFrame(() => {
+      if (location.hash) handleHash();
+    });
+
+    window.addEventListener('pageshow', () => {
+      if (modal.classList.contains('hidden')) document.documentElement.style.overflow = '';
+    });
+  </script>
+</body>
+</html>
